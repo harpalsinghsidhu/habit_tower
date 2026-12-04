@@ -1,6 +1,6 @@
 [app]
-title = Night Journal
-package.name = nightjournal
+title = Habit Tower
+package.name = habittower
 package.domain = org.example
 source.dir = .
 source.include_exts = py
