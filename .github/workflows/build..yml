@@ -38,6 +38,9 @@ jobs:
             ~/.buildozer
           key: buildozer-${{ hashFiles('buildozer.spec') }}
 
+      - name: Restore keystore
+        run: echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > $HOME/my-release.keystore
+
       - name: Build APK
         run: buildozer -v android debug
 
